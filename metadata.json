@@ -1,0 +1,6 @@
+{
+  "name": "Vector Scalar Multiplier",
+  "description": "An interactive, high-fidelity 2D and 3D vector-scalar product simulator with real-time plotting, manual coordinates input, and fully rotatable canvas landscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
